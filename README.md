@@ -1,10 +1,10 @@
+[**简体中文**](https://github.com/chengshu228/LeetCode-Py/blob/main/README.md)　|　[English](https://github.com/chengshu228/LeetCode-Py/blob/main/README.en.md)
+
 # 算法通关手册（LeetCode）
 
 > **Fork 导读** · 这份 [itcharge 的算法通关手册](https://github.com/itcharge/LeetCode-Py)把知识点、题解和代码模板放在一起。第一次阅读可以从[目录](Contents/index.md)进入，也可以沿着下面的路线做一道题。
 >
 > **例题**　[数组](Contents/01.Array/) → [哈希表](Contents/05.Hash-Table/) → [两数之和](Solutions/0001.%20两数之和.md) → [更多题解](Solutions/) · [代码模板](Templates/)
->
-> *A fork of the original study guide. Follow the links above from an algorithm concept to a worked example.*
 
 ## 项目简介
 
@@ -28,7 +28,7 @@
 
 ![](./Assets/Images/algo-book-dark.png)
 
-## 关于作者
+## 关于原作者
 
 我是一名 iOS / macOS 的开发程序员，另外也是北航软院的一名非全硕士（在读）。曾在大学期间学习过算法知识，并参加过 3 年的 ACM 比赛， 但水平有限，未能取得理想成绩。但是这 3 年的 ACM 经历，给我最大的收获是锻炼了自己的逻辑思维和解决实际问题的能力，这种能力为我今后的工作、学习打下了坚实的基础。
 
@@ -45,7 +45,7 @@
 
 - 本教程采用 [知识署名—非商业性使用—禁止演绎（BY-NC-ND）4.0 协议国际许可协议](https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode.zh-Hans) 进行许可。
 - 本教程题解中的所有题目版权均归  [LeetCode](https://leetcode.com/) 和 [力扣中国](https://leetcode.cn/) 所有。
-# 内容章节
+## 内容章节
 
 ## 00. 绪论
 
