@@ -1,5 +1,11 @@
 # 算法通关手册（LeetCode）
 
+> **Fork 导读** · 这份 [itcharge 的算法通关手册](https://github.com/itcharge/LeetCode-Py)把知识点、题解和代码模板放在一起。第一次阅读可以从[目录](Contents/index.md)进入，也可以沿着下面的路线做一道题。
+>
+> **例题**　[数组](Contents/01.Array/) → [哈希表](Contents/05.Hash-Table/) → [两数之和](Solutions/0001.%20两数之和.md) → [更多题解](Solutions/) · [代码模板](Templates/)
+>
+> *A fork of the original study guide. Follow the links above from an algorithm concept to a worked example.*
+
 ## 项目简介
 
 - **「算法与数据结构」** 基础知识的讲解教程，「LeetCode」800+ 道题目的详细解析。本项目易于理解，没有大跨度的思维跳跃，项目中使用部分图示、例子来帮助理解。
